@@ -1,0 +1,46 @@
+.main{
+    display:flex;
+}
+#div1{
+    display:flex;
+    padding: 10px;
+    margin:0px 0px 0px 100px;
+}
+
+.nav-section{
+    display:flex;
+    justify-content: right;
+    padding-left:80%;
+    margin-left:auto;
+    padding: 0px 100px 0px 0px;
+    gap:30px;
+    align-items: center; 
+}
+.button{
+    background-color: blue;
+    color: azure;
+    border-radius: 5px;
+}
+.home{
+    display: flex;
+    background-color: white;
+}
+.hello{
+    display: flex;
+    padding: 10px;
+    margin:0px 0px 0px 100px;
+    flex-direction: column;
+}
+.div2{
+    background-color: rgba(240, 248, 255, 0.87);
+    border-radius: 15px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin:0px 100px 0px 0px;
+}
+#p1{
+    border:2px solid blue;
+    margin: 20px;
+}
